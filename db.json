@@ -1,0 +1,538 @@
+{
+  "logo": {
+    "id": "1",
+    "title": "Travel"
+  },
+  "navbar": [
+    {
+      "id": "1",
+      "lang": "en",
+      "text": "Home",
+      "route": "/"
+    },
+    {
+      "id": "2",
+      "lang": "en",
+      "text": "About",
+      "route": "/about"
+    },
+    {
+      "id": "3",
+      "lang": "en",
+      "text": "Contact",
+      "route": "/contact"
+    },
+    {
+      "id": "4",
+      "lang": "en",
+      "text": "Reviews",
+      "route": "/reviews"
+    },
+    {
+      "id": "5",
+      "lang": "am",
+      "text": "Գլխավոր",
+      "route": "/"
+    },
+    {
+      "id": "6",
+      "lang": "am",
+      "text": "Մեր մասին",
+      "route": "/about"
+    },
+    {
+      "id": "7",
+      "lang": "am",
+      "text": "Կապ",
+      "route": "/contact"
+    },
+    {
+      "id": "8",
+      "lang": "am",
+      "text": "Կարծիք",
+      "route": "/reviews"
+    }
+  ],
+  "lang": [
+    {
+      "id": 1,
+      "code": "en"
+    },
+    {
+      "id": 2,
+      "code": "am"
+    }
+  ],
+  "footer_label": [
+    {
+      "id": "1",
+      "lang": "en",
+      "title": "Travel",
+      "credit": "Created by Vazgen Mkheyan | all rigthts reserved",
+      "social_links": [
+        {
+          "id": "1",
+          "image": "./footer/facebook.svg",
+          "url": "https://www.facebook.com"
+        },
+        {
+          "id": "2",
+          "image": "./footer/instagram.svg",
+          "url": "https://www.instagram.com"
+        },
+        {
+          "id": "3",
+          "image": "./footer/twitter.svg",
+          "url": "https://x.com"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "lang": "am",
+      "title": "Travel",
+      "credit": "Ստեղծվել է Վազգեն Մխեյանի կողմից | բոլոր իրավունքները պաշտպանված են",
+      "social_links": [
+        {
+          "id": "1",
+          "image": "./footer/facebook.svg",
+          "url": "https://www.facebook.com"
+        },
+        {
+          "id": "2",
+          "image": "./footer/instagram.svg",
+          "url": "https://www.instagram.com"
+        },
+        {
+          "id": "3",
+          "image": "./footer/twitter.svg",
+          "url": "https://x.com"
+        }
+      ]
+    }
+  ],
+  "home_page_slider": [
+    {
+      "id": 1,
+      "lang": "en",
+      "title": "Home",
+      "descr": "Empowering Girls to Explore the World",
+      "image": "./slider/slide1.jpg"
+    },
+    {
+      "id": 2,
+      "lang": "en",
+      "title": "About",
+      "descr": "Inspiring Unique Adventures for Every Girl",
+      "image": "./slider/slide2.jpg"
+    },
+    {
+      "id": 3,
+      "lang": "en",
+      "title": "Contact",
+      "descr": "Your Next Adventure Awaits, Brave Girl",
+      "image": "./slider/slide3.jpg"
+    },
+    {
+      "id": 4,
+      "lang": "am",
+      "title": "Գլխավոր",
+      "descr": "Ներգրավեք Աղջիկներին Բացահայտելու Աշխարհը",
+      "image": "./slider/slide1.jpg"
+    },
+    {
+      "id": 5,
+      "lang": "am",
+      "title": "Մեր մասին",
+      "descr": "Հետևեք Անհավանական արկածների յուրաքանչյուր աղջկա համար",
+      "image": "./slider/slide2.jpg"
+    },
+    {
+      "id": 6,
+      "lang": "am",
+      "title": "Կապ",
+      "descr": "Քո Հաջորդ Արկածը Սպասում է Քեզ, Դրախտային Աղջիկ",
+      "image": "./slider/slide3.jpg"
+    }
+  ],
+  "homepage_packages_heading": [
+    {
+      "id": "1",
+      "lang": "en",
+      "title": "Our girls"
+    },
+    {
+      "id": "2",
+      "lang": "am",
+      "title": "Մեր աղջիկներ"
+    }
+  ],
+  "homepage_packages": [
+    {
+      "id": "1",
+      "lang": "en",
+      "discount": "10%",
+      "image": "./packages/g1-london.jpg",
+      "title": "London",
+      "price": 17.99
+    },
+    {
+      "id": "2",
+      "lang": "en",
+      "discount": "15%",
+      "image": "./packages/g2-dubai.png",
+      "title": "Dubai",
+      "price": 15.49
+    },
+    {
+      "id": "3",
+      "lang": "en",
+      "discount": "20%",
+      "image": "./packages/g3-paris.jpg",
+      "title": "Paris",
+      "price": 13.99
+    },
+    {
+      "id": "4",
+      "lang": "en",
+      "discount": "15%",
+      "image": "./packages/g4-montenegro.png",
+      "title": "Montenegro",
+      "price": 14.99
+    },
+    {
+      "id": "5",
+      "lang": "en",
+      "discount": "30%",
+      "image": "./packages/g5-egypt.jpg",
+      "title": "Egypt",
+      "price": 10.99
+    },
+    {
+      "id": "6",
+      "lang": "en",
+      "discount": "15%",
+      "image": "./packages/g6-australia.png",
+      "title": "Australia",
+      "price": 16.49
+    },
+    {
+      "id": "7",
+      "lang": "en",
+      "discount": "10%",
+      "image": "./packages/g7-rome.jpg",
+      "title": "Rome",
+      "price": 14.49
+    },
+    {
+      "id": "8",
+      "lang": "en",
+      "discount": "25%",
+      "image": "./packages/g8-sakura.png",
+      "title": "Sakura",
+      "price": 17.99
+    },
+    {
+      "id": "9",
+      "lang": "en",
+      "discount": "10%",
+      "image": "./packages/g9-ovchovitsa.jpg",
+      "title": "Ovchovitsa",
+      "price": 11.49
+    },
+    {
+      "id": "10",
+      "lang": "am",
+      "discount": "10%",
+      "image": "./packages/g1-london.jpg",
+      "title": "Լոնդոն",
+      "price": 17.99
+    },
+    {
+      "id": "11",
+      "lang": "am",
+      "discount": "15%",
+      "image": "./packages/g2-dubai.png",
+      "title": "Դուբայ",
+      "price": 15.49
+    },
+    {
+      "id": "12",
+      "lang": "am",
+      "discount": "20%",
+      "image": "./packages/g3-paris.jpg",
+      "title": "Փարիզ",
+      "price": 13.99
+    },
+    {
+      "id": "13",
+      "lang": "am",
+      "discount": "15%",
+      "image": "./packages/g4-montenegro.png",
+      "title": "Չեռնոգորիա",
+      "price": 14.99
+    },
+    {
+      "id": "14",
+      "lang": "am",
+      "discount": "30%",
+      "image": "./packages/g5-egypt.jpg",
+      "title": "Եգիպտոս",
+      "price": 10.99
+    },
+    {
+      "id": "15",
+      "lang": "am",
+      "discount": "15%",
+      "image": "./packages/g6-australia.png",
+      "title": "Ավստրալիա",
+      "price": 16.49
+    },
+    {
+      "id": "16",
+      "lang": "am",
+      "discount": "10%",
+      "image": "./packages/g7-rome.jpg",
+      "title": "Հռոմ",
+      "price": 14.49
+    },
+    {
+      "id": "17",
+      "lang": "am",
+      "discount": "25%",
+      "image": "./packages/g8-sakura.png",
+      "title": "Սակուրա",
+      "price": 17.99
+    },
+    {
+      "id": "18",
+      "lang": "am",
+      "discount": "10%",
+      "image": "./packages/g9-ovchovitsa.jpg",
+      "title": "Ովչովիցա",
+      "price": 11.49
+    }
+  ],
+  "aboutpage_lable": [
+    {
+      "id": 1,
+      "lang": "en",
+      "title": "About us",
+      "descr": "We are a passionate travel agency dedicated to inspiring girls through new adventures and unforgettable journeys. With years of experience, our team supports each traveler, taking care of every detail — from planning the perfect itinerary to arranging accommodations, transportation, and unique experiences tailored to personal preferences. Our expert team provides guidance and support before, during, and after the trip, ensuring a smooth and memorable adventure. Whether seeking cultural exploration, relaxing getaways, or thrilling experiences, we strive to make every journey inspiring, enjoyable, and truly unforgettable."
+    },
+    {
+      "id": 2,
+      "lang": "am",
+      "title": "Մեր մասին",
+      "descr": "Մենք եռանդուն ճանապարհորդական գործակալություն ենք, որը նպատակ ունի աղջիկներին ոգեշնչել նոր արկածների և ճամփորդությունների միջոցով: Տարիների փորձ ունեցող մեր թիմը աջակցում է յուրաքանչյուրին՝ հոգ տանելով ամեն մանրուքի մասին՝ սկսած ճամփորդության պլանավորումից մինչև հանգստի, տրանսպորտի և յուրահատուկ փորձառությունների կազմակերպում՝ ըստ նախասիրությունների: Մեր փորձառու մասնագետները տրամադրում են աջակցություն ուղևորությունից առաջ, ընթացքում և հետո՝ ապահովելով հարթ և հիշարժան արկած: Անկախ նրանից, թե փնտրում եք մշակութային ուսումնասիրություններ, հանգստյան միջոցառումներ կամ արկածային ուղևորություններ, մենք ձգտում ենք յուրաքանչյուր ճամփորդությունը դարձնել ոգեշնչող, հաճելի և իսկապես անմոռանալի:"
+    }
+  ],
+  "aboutpage_team_heading": [
+    {
+      "id": 1,
+      "lang": "en",
+      "title": "Our team"
+    },
+    {
+      "id": 2,
+      "lang": "am",
+      "title": "Մեր թիմը"
+    }
+  ],
+  "aboutpage_team": [
+    {
+      "id": 1,
+      "lang": "en",
+      "image": "./about/man1.jpg",
+      "name": "Tatevik Petrosyan",
+      "profession": "Project Manager"
+    },
+    {
+      "id": 2,
+      "lang": "en",
+      "image": "./about/man2.jpg",
+      "name": "Lusine Hovhannisyan",
+      "profession": "Lead Developer"
+    },
+    {
+      "id": 3,
+      "lang": "en",
+      "image": "./about/man3.jpg",
+      "name": "Nare Grigoryan",
+      "profession": "Marketing Director"
+    },
+    {
+      "id": 4,
+      "lang": "en",
+      "image": "./about/woman1.jpg",
+      "name": "Sophia Bennett",
+      "profession": "UI/UX Designer"
+    },
+    {
+      "id": 5,
+      "lang": "en",
+      "image": "./about/woman2.jpg",
+      "name": "Emma Collins",
+      "profession": "Content Strategist"
+    },
+    {
+      "id": 6,
+      "lang": "en",
+      "image": "./about/woman3.jpg",
+      "name": "Isabella Moore",
+      "profession": "Public Relations Manager"
+    },
+    {
+      "id": 7,
+      "lang": "am",
+      "image": "./about/man1.jpg",
+      "name": "Տաթևիկ Պետրոսյան",
+      "profession": "Նախագծերի ղեկավար"
+    },
+    {
+      "id": 8,
+      "lang": "am",
+      "image": "./about/man2.jpg",
+      "name": "Լուսինե Հովհաննիսյան",
+      "profession": "Առաջատար ծրագրավորող"
+    },
+    {
+      "id": 9,
+      "lang": "am",
+      "image": "./about/man3.jpg",
+      "name": "Նարե Գրիգորյան",
+      "profession": "Մարքեթինգի տնօրեն"
+    },
+    {
+      "id": 10,
+      "lang": "am",
+      "image": "./about/woman1.jpg",
+      "name": "Սոֆիա Բենեթ",
+      "profession": "UI/UX դիզայներ"
+    },
+    {
+      "id": 11,
+      "lang": "am",
+      "image": "./about/woman2.jpg",
+      "name": "Էմմա Քոլինզ",
+      "profession": "Բովանդակության ռազմավար"
+    },
+    {
+      "id": 12,
+      "lang": "am",
+      "image": "./about/woman3.jpg",
+      "name": "Իզաբելա Մուր",
+      "profession": "Հասարակական կապերի մենեջեր"
+    }
+  ],
+  "contactpage_label": [
+    {
+      "id": "1",
+      "lang": "en",
+      "title": "Your message",
+      "form_input_placeholder_name": "Enter your name",
+      "form_input_placeholder_email": "Enter your email",
+      "form_input_placeholder_message": "Enter your message",
+      "form_send_succesfully": "Your email has been sent succesfully.",
+      "form_send_error": "An error occured",
+      "btn_text": "Send"
+    },
+    {
+      "id": "2",
+      "lang": "am",
+      "title": "Ձեր նամակը",
+      "form_input_placeholder_name": "Մուտքագրեք ձեր անունը",
+      "form_input_placeholder_email": "Մուտքագրեք ձեր Էլ․փոստը",
+      "form_input_placeholder_message": "Մուտքագրեք ձեր նամակը",
+      "form_send_succesfully": "Ձեր նամակը հաջողությամբ ուղարկվեց",
+      "form_send_error": "Տեղի ունեցավ սխալ",
+      "btn_text": "Ուղարկել"
+    }
+  ],
+  "reviewspage_label": [
+    {
+      "id": 1,
+      "lang": "en",
+      "image": "./about/man1.jpg",
+      "name": "Tatevik Petrosyan",
+      "text": "This travel service made my trip to London unforgettable! Highly recommended."
+    },
+    {
+      "id": 2,
+      "lang": "en",
+      "image": "./about/woman1.jpg",
+      "name": "Ani Hakobyan",
+      "text": "Amazing experience! The team organized everything perfectly."
+    },
+    {
+      "id": 3,
+      "lang": "en",
+      "image": "./about/man2.jpg",
+      "name": "Elina Davtyan",
+      "text": "Best travel agency I’ve ever used. Great service and support."
+    },
+    {
+      "id": 4,
+      "lang": "am",
+      "image": "./about/man1.jpg",
+      "name": "Տաթևիկ Պետրոսյան",
+      "text": "Այս ճանապարհորդությունը Լոնդոնում անմոռանալի էր: Խորհուրդ եմ տալիս բոլորին:"
+    },
+    {
+      "id": 5,
+      "lang": "am",
+      "image": "./about/woman1.jpg",
+      "name": "Անի Հակոբյան",
+      "text": "Հրաշալի փորձ! Թիմը ամեն ինչ կազմակերպեց իդեալական:"
+    },
+    {
+      "id": 6,
+      "lang": "am",
+      "image": "./about/man2.jpg",
+      "name": "Էլինա Դավթյան",
+      "text": "Լավագույն ճանապարհորդական գործակալությունը, որը երբևէ օգտագործել եմ:"
+    },
+    {
+      "id": 7,
+      "lang": "en",
+      "image": "./about/man3.jpg",
+      "name": "Ani Hakobyan",
+      "text": "Exceptional service and attention to detail. Loved it!"
+    },
+    {
+      "id": 8,
+      "lang": "en",
+      "image": "./about/woman2.jpg",
+      "name": "Mariam Sargsyan",
+      "text": "The trip was seamless and memorable thanks to this amazing team."
+    },
+    {
+      "id": 9,
+      "lang": "en",
+      "image": "./about/woman3.jpg",
+      "name": "Nare Grigoryan",
+      "text": "Highly professional and very helpful. I’ll definitely use them again."
+    },
+    {
+      "id": 10,
+      "lang": "am",
+      "image": "./about/man3.jpg",
+      "name": "Անի Հակոբյան",
+      "text": "Գերազանց սպասարկում և ուշադրություն մանրուքներին. Ինձ շատ դուր եկավ:"
+    },
+    {
+      "id": 11,
+      "lang": "am",
+      "image": "./about/woman2.jpg",
+      "name": "Մարիամ Սարգսյան",
+      "text": "Ճամփորդությունը հարթ և հիշարժան էր շնորհիվ այս թիմի:"
+    },
+    {
+      "id": 12,
+      "lang": "am",
+      "image": "./about/woman3.jpg",
+      "name": "Նարե Գրիգորյան",
+      "text": "Համակարգված և շատ օգտակար. Անպայման կօգտագործեմ կրկին:"
+    }
+  ]
+}

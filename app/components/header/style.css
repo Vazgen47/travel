@@ -1,0 +1,118 @@
+header {
+    padding: 12px 50px;
+    background: linear-gradient(90deg, #6A11CB, #2575FC);
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.35);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    backdrop-filter: blur(12px);
+    border-bottom: 2px solid rgba(255,255,255,0.1);
+}
+
+.logo {
+    font-size: 34px;
+    font-weight: 900;
+    color: #fff;
+    text-decoration: none;
+    letter-spacing: 1.5px;
+    transition: transform 0.3s, color 0.3s, text-shadow 0.3s;
+}
+.logo:hover {
+    transform: scale(1.25) rotate(-3deg);
+    color: #ffe;
+    text-shadow: 2px 2px 12px rgba(0, 0, 0, 0.5);
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+nav a {
+    font-size: 20px;
+    font-weight: 600;
+    color: #fff;
+    text-decoration: none;
+    position: relative;
+    font-family: 'Ubuntu', sans-serif;
+    transition: all 0.3s ease;
+}
+nav a::after {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 3px;
+    bottom: -6px;
+    left: 0;
+    background: linear-gradient(90deg, #ffe, #ff8aff);
+    border-radius: 3px;
+    transition: width 0.35s ease;
+}
+nav a:hover::after {
+    width: 100%;
+}
+nav a:hover {
+    color: #ffebff;
+    transform: scale(1.08);
+}
+
+.language-dropdown {
+    position: relative;
+    font-family: 'Ubuntu', sans-serif;
+    color: #fff;
+    cursor: pointer;
+}
+.selected-lang {
+    padding: 8px 20px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 18px;
+    letter-spacing: 1px;
+    transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+}
+.selected-lang:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.05);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 115%;
+    left: -20%;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.92);
+    border-radius: 14px;
+    overflow: hidden;
+    min-width: 130px;
+    display: none;
+    flex-direction: column;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(8px);
+    z-index: 1001;
+}
+.language-dropdown:hover .dropdown-menu {
+    display: flex;
+}
+.dropdown-menu p {
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #fff;
+    margin: 0;
+    transition: all 0.3s ease;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.dropdown-menu p:last-child {
+    border-bottom: none;
+}
+.dropdown-menu p:hover {
+    background: linear-gradient(90deg, #6A11CB, #2575FC);
+    color: #fff;
+    transform: scale(1.08);
+}
